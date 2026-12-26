@@ -1,4 +1,4 @@
-import {
+﻿import {
   Activity,
   Anchor,
   Archive,
@@ -18,7 +18,7 @@ import {
   FileCode,
   FileCog,
   FileText,
-  FingerprintPattern,
+  Fingerprint,
   Flame,
   Folder,
   FolderArchive,
@@ -71,7 +71,7 @@ export const ICON_MAP: Record<string, LucideIcon> = {
   "file-code": FileCode,
   "file-cog": FileCog,
   "file-text": FileText,
-  "fingerprint-pattern": FingerprintPattern,
+  "fingerprint-pattern": Fingerprint,
   flame: Flame,
   folder: Folder,
   "folder-archive": FolderArchive,
@@ -102,3 +102,4 @@ export const ICON_MAP: Record<string, LucideIcon> = {
   "user-check": UserCheck,
   workflow: Workflow,
 };
+

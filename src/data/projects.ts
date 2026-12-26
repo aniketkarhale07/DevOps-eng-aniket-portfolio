@@ -1,4 +1,4 @@
-export interface Tech { name: string; role: string }
+﻿export interface Tech { name: string; role: string }
 export interface Project {
   id: string;
   num: string;
@@ -25,7 +25,7 @@ export interface Project {
   related: string[];
 }
 
-const gh = (r: string) => `https://github.com/vijaykardak96k-dev/${r}`;
+const gh = (r: string) => `https://github.com/aniketkarhale07/${r}`;
 
 export const projects: Project[] = [
   {
@@ -166,3 +166,4 @@ export const projects: Project[] = [
 
 export const getProject = (id: string) => projects.find((p) => p.id === id);
 export const allTags = ["All", ...Array.from(new Set(projects.flatMap((p) => p.tags)))];
+

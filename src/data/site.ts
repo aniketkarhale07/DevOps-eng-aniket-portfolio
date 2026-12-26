@@ -1,15 +1,15 @@
-export const SITE_URL = "https://devops-eng-vijay.onrender.com";
+export const SITE_URL = "https://devops-eng-aniket.onrender.com";
 
 export const profile = {
-  name: "Vijay Kardak",
+  name: "Aniket karhale",
   role: "Entry-Level DevOps Engineer",
   positioning: "AWS · Kubernetes · CI/CD · Infrastructure Automation",
   location: "India",
-  email: "vijaykardak96k@gmail.com",
-  github: "https://github.com/vijaykardak96k-dev",
-  dockerhub: "https://hub.docker.com/u/vijaykardak",
-  linkedin: "https://www.linkedin.com/in/vijay-kardak-9b3817393",
-  whatsapp: "https://wa.me/918010906561",
+  email: "karhaleaniket932@gmail.com",
+  github: "https://github.com/aniketkarhale07",
+  dockerhub: "https://hub.docker.com/u/aniketkarhale",
+  linkedin: "https://www.linkedin.com/in/aniket-karhale-099ba137a",
+  whatsapp: "https://wa.me/8788250871",
   resume: "/resume.pdf",
   education: {
     degree: "Bachelor of Computer Applications (BCA), final year",
